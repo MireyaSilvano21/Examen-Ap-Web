@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXAMEN</title>
+    <link  rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+    <header>
+        <h1 class="saludo">EXAMEN PARA LLORAR LAGRIMAS</h1>
+    </header>
+    <main>
+        <label for="nombre">
+            nombre
+        </label>
+           
+        <input type="text" class="nombre" id="nombre" required>
+
+        <label for ="email">
+            email
+        <input type="text" class="email" id="email" required>
+        </label>
+        <label for = "edad">
+            edad
+            <input type="number" class="edad" id="edad" min="18" max="100" required >
+        </label>
+
+        <label for="pais">
+            pais
+            <input type="text" class="pais" id="pais" required>
+        </label>
+        <button class="btnGuardar">Guardar</button>
+        <div id="aviso"></div>
+    </main>
+     <footer>
+      <p>Examen</p>
+     </footer>
+    <script src="js/app.js"></script>
+    
+</body>
+</html>
